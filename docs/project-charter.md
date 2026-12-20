@@ -2,11 +2,11 @@
 
 ## Reaction-Wheel Self-Righting Cube
 
-*Document ID*: RSC-CH-001
-*Revision*: 0.1
-*Project Classification*: Independant R&D
-*Project Status*: Setup
-*Project Lead*: Brayden A. Gossett
+**Document ID**: RSC-CH-001
+**Revision**: 0.1
+**Project Classification**: Independant R&D
+**Project Status**: Setup
+**Project Lead**: Brayden A. Gossett
 
 #
 
