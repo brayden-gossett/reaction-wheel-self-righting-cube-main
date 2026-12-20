@@ -35,7 +35,7 @@ Design, mathematically model, simulate, construct, and experimentally validate a
 
 ## 4. Scope of Work
 
-_Included_
+**Included:**
 
 - Mechanical design and CAD development.
 - Rotational dynamics and mathematical modeling.
@@ -45,7 +45,7 @@ _Included_
 - Prototype manufacturing and assembly.
 - Experimental testing and performance evaluation.
 
-_Excluded from the initial development scope:_
+**Excluded from the initial development scope:**
 
 - Autonomous navigation.
 - Wireless operation as a primary requirement.
@@ -54,7 +54,7 @@ _Excluded from the initial development scope:_
 
 ## 5. Preliminary Design Philosophy
 
-_The project will prioritize:_
+**The project will prioritize:**
 
 1. Mathematical validity.
 2. Mechanical feasibility.
@@ -75,19 +75,19 @@ The project will be considered successful when a physical prototype demonstrates
 
 Individual milestones will be validated separately.
 
-7. Development Methodology
+## 7. Development Methodology
 
 The project will follow an iterative engineering development process:
 
 Research → Mathematical Modeling → Simulation → Mechanical Design → Electronics → Control Development → Prototyping → Testing → Optimization.
 
-8. Documentation Standards
+## 8. Documentation Standards
 
 All major design decisions, calculations, simulation results, CAD revisions, experimental procedures, and test results will be documented.
 
 Technical claims must be supported by calculations, simulation, experimental evidence, or cited research.
 
-9. Project Deliverables
+## 9. Project Deliverables
 
 - Technical research and literature review.
 - Mathematical model and equations of motion.
